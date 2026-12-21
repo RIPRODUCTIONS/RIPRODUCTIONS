@@ -8,8 +8,8 @@ Website: [rippyproductions.com](https://rippyproductions.com) · All apps: [App 
 | Product | What it is |
 |---|---|
 | [Ripple Agents](https://rippyproductions.com/agents/) | A done-for-you AI agent on your own business accounts. It posts, follows up and drafts review replies, and every week it sends a report with a link to each job. |
-| [Ripple Missed-Call](https://local.rippyproductions.com/) | Missed-call alerts for local trades: a text with the caller's number when a caller leaves a voicemail. |
-| [Ask Donnie](https://donnie4i.com) | Construction AI. Building-code answers cited to the exact section, itemized cost estimates and blueprint reads, with a construction-management suite. |
+| [Ripple Missed-Call](https://local.rippyproductions.com/) | Missed-call alerts for local trades, not live yet: once it opens, it texts you the caller's number when a caller leaves a voicemail. |
+| [Ask Donnie](https://donnie4i.com) | Construction AI. Building-code answers with a section reference to verify, itemized estimates from plans or confirmed quantities, and project paperwork. |
 | [Wingman Protocol](https://wingmanprotocol.com) | A live MCP platform for AI agents: hosted tools that actually run, persistent memory and identity, web research and browser automation through one API. |
 
 **iPhone apps**
@@ -25,7 +25,7 @@ Website: [rippyproductions.com](https://rippyproductions.com) · All apps: [App 
 | [Wingman Protocol: Dating Coach](https://apps.apple.com/us/app/id6790904141) | Find the stage where you lose matches, then fix that stage. |
 | [TenantTrail: Rental Evidence](https://apps.apple.com/us/app/id6788558719) | Photo proof of your rental's condition, room by room. |
 | [Paycheck Planner: Bills](https://apps.apple.com/us/app/id6790506082) | See what is safe to spend before your next payday. |
-| [PomodoroPal: Focus Timer](https://apps.apple.com/us/app/id6761643525) | A Pomodoro focus timer with streaks and session history. |
+| [PomodoroPal: Pomodoro Timer](https://apps.apple.com/us/app/id6761643525) | A Pomodoro focus timer with streaks and session history. |
 | [Heavy Pour](https://apps.apple.com/us/app/id6790824714) (iPad) | Pour a drink where density, not you, decides the order. |
 
 **Open source here**

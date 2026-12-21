@@ -9,7 +9,7 @@ Website: [rippyproductions.com](https://rippyproductions.com) · All apps: [App 
 |---|---|
 | [Ripple Agents](https://rippyproductions.com/agents/) | A done-for-you AI agent on your own business accounts. It posts, follows up and drafts review replies, and every week it sends a report with a link to each job. |
 | [Ripple Missed-Call](https://local.rippyproductions.com/) | Missed-call alerts for local trades, not live yet: once it opens, it texts you the caller's number when a caller leaves a voicemail. |
-| [Ask Donnie](https://donnie4i.com) | Construction AI. Building-code answers with a section reference to verify, itemized estimates from plans or confirmed quantities, and project paperwork. |
+| [Ask Donnie](https://donnie4i.com) | Construction AI. Building-code answers with a section reference to verify, itemized estimates from the quantities you confirm (plans for reference), and project paperwork. |
 | [Wingman Protocol](https://wingmanprotocol.com) | A live MCP platform for AI agents: hosted tools that actually run, persistent memory and identity, web research and browser automation through one API. |
 
 **iPhone apps**
@@ -26,12 +26,13 @@ Website: [rippyproductions.com](https://rippyproductions.com) · All apps: [App 
 | [TenantTrail: Rental Evidence](https://apps.apple.com/us/app/id6788558719) | Photo proof of your rental's condition, room by room. |
 | [Paycheck Planner: Bills](https://apps.apple.com/us/app/id6790506082) | See what is safe to spend before your next payday. |
 | [PomodoroPal: Pomodoro Timer](https://apps.apple.com/us/app/id6761643525) | A Pomodoro focus timer with streaks and session history. |
-| [Heavy Pour](https://apps.apple.com/us/app/id6790824714) (iPad) | Pour a drink where density, not you, decides the order. |
+| [Everyone In: Group Photo Fix](https://apps.apple.com/us/app/id6832114639) | Fix the blinks in a group photo, and add the person who took it. |
+| [Heavy Pour: Bartender Strategy](https://apps.apple.com/us/app/id6790824714) (iPad) | Pour a drink where density, not you, decides the order. |
 
 **Open source here**
 
 - [**wingman-agent-gateway**](https://github.com/RIPRODUCTIONS/wingman-agent-gateway): the MCP gateway behind Wingman Protocol. Listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.wingmanprotocol.agent/gateway) as `com.wingmanprotocol.agent/gateway`. `MIT`
-- [**endstate**](https://github.com/RIPRODUCTIONS/endstate): prove your agent's done / live / sent claims by checking the end state. Zero-dependency bash, known-positive controls built in. `MIT`
+- [**endstate**](https://github.com/RIPRODUCTIONS/endstate): prove your agent's done / live / sent claims by checking the end state. Plain bash with nothing to install, known-positive controls built in. `MIT`
 - [**wingman-mcp-server**](https://github.com/RIPRODUCTIONS/wingman-mcp-server): pay-per-call AI services (image generation, LLM, SEO, scraping) via x402 on Base L2.
 
 Support: help@rippyproductions.com
